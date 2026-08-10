@@ -1,6 +1,5 @@
 # ==========================================
 # Heart Rate Zone Calculator
-# Sports Science Python Project - Day 5
 # Author: Abhishek Tomar
 # ==========================================
 
